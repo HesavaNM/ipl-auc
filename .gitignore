@@ -1,0 +1,13 @@
+node_modules/
+node_modules - Copy/
+**/node_modules/
+**/node_modules - Copy/
+dist/
+ipl/
+*- Copy.*
+**/*- Copy.*
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+src - Copy/
